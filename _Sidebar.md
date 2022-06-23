@@ -1,1 +1,2 @@
-[Домашняя](https://github.com/ytatichno/obsidian-spaced-repetition/wiki/Ru:Home)
+Странички:
+* [Домашняя](https://github.com/ytatichno/obsidian-spaced-repetition/wiki/Ru:Home)
